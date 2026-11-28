@@ -28,4 +28,4 @@ build-monitor-plugin:1.14-985.v7b_f37b_3d0b_f5
 release:2.19
 embeddable-build-status:637.vd878e68178f8
 sonar:2.19.0
-jquery:1.12.4-3
+jquery:1.12.4-92.v6a_fca_7ffa_079
